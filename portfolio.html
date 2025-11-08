@@ -1,82 +1,209 @@
 <!DOCTYPE html>
 
 <html lang="en">
-	<head>
-	 <meta charset="UTF-8">
-		<title>My Portfolio</title>
-	</head>
-	
-	<body>
-		<h1>Ravishan Liyanage</h1>
-		<p>I'm Ravishan Liyanage. </p>
-		<h2>About Me</h2>
-		<p>I'm Ravishan Liyanage. </p>
-		<hr>
-		
-		<h2>Skills</h2>
-		<ul>
-		 <li>C</li>
-		 <li>Java</li>
-		 <li>Python</li>
-		 <li>HTML</li>
-		 <li>CSS</li>
-		</ul>
-		<hr>
+  <head>
+    <meta charset="UTF-8" />
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+  </head>
 
-		<h2>Projects</h2>
-		<table border="1">
-		 <caption>Project Details</caption>
-		 <thead>
-		  <tr>
-		   <th>Project Name</th>
-		   <th>Description</th>
-		   <th>Technology Used</th>
-		  </tr>
-		 </thead>
-		 <tbody>
-		  <tr>
-		   <td>To-do list app</td>
-		   <td>Description 1</td>
-		   <td>React native</td>
-		  </tr>
-		  <tr>
-		   <td>Hospital Management System</td>
-		   <td>Description 2</td>
-		   <td>Java</td>
-		  </tr>
-		  <tr>
-		   <td>Library Management System</td>
-		   <td>Description 3</td>
-		   <td>Java</td>
-		  </tr>
-		 </tbody>
-		</table>
-		<hr>
-		
-		<h2>Contact Me</h2>
-		<Form>
-		 <p>
-			<label for="name">Name : </label>
-			<input type="text" id="name">
-		 </p>
-		 <p>
-			<label for="email">Email : </label>
-			<input type="email" id="email">
-		 </p>
-		 <p>
-			<label for="msg">Message : </label>
-			<textarea id="msg" rows="5" cols="50" placeholder="Enter your message here"> </textarea>
-		 </p>
-		 <button type="submit">Submit</button>
-		</Form>
-			
-	</body>	
-	
-	<hr>
-	<footer>
-		<p><a href="https://github.com/ravishan21-tech">Github</a></p>
-		<p><a href="https://www.linkedin.com/in/ravishan-liyanage-21336b366?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app
-">Linkedln</a></p>
-	</footer>
+  <body>
+    <div class="heading">
+      <div class="profile">
+        <img src="./profile-picture.jpg" alt="profile picture" class="propic" />
+        <div class="profile-text">
+          <h1>RAVISHAN LIYANAGE</h1>
+          <p>Full Stack Software Developer - building simple, useful apps</p>
+        </div>
+      </div>
+    </div>
 
+    <nav class="navbar navbar-expand-lg fixed-top">
+      <div class="container-fluid">
+        <img
+          src="./profile-picture.jpg"
+          alt="profile-picture"
+          class="nav-propic"
+        />
+        <a class="navbar-brand" href="#">Ravishan Liyanage</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNavDropdown"
+          aria-controls="navbarNavDropdown"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavDropdown">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link" aria-current="page" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#skills">Skills</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#projects">Projects</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <div class="about" id="about">
+      <h3>About Me</h3>
+      <p>
+        I'm Ravishan. A passionate Full Stack Developer with strong focus on
+        building efficient, scalable, and user-friendly web applications. I
+        enjoy working across the entire development process from designing
+        responsive front-end interfaces to developing robust back-end systems.
+        My toolkit includes technologies like HTML, CSS, JavaScript, React,
+        Node.js, and databases such as MongoDB and MySQL. I always eager to
+        learn new technologies and improve my craft, with a goal of creating
+        seamless digital experiences that make a real impact.
+      </p>
+    </div>
+
+    <div class="skills" id="skills">
+      <h3>Skills</h3>
+      <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Node.js</li>
+        <li>React</li>
+        <li>C/C++</li>
+        <li>Java</li>
+        <li>MongoDB</li>
+        <li>MySQL</li>
+      </ul>
+    </div>
+
+    <div class="projects" id="projects">
+      <h3>Projects</h3>
+
+      <table border="1">
+        <thead>
+          <tr>
+            <th>Project Name</th>
+            <th>Description</th>
+            <th>Technology Used</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>To-Do List App</td>
+            <td>
+              A mobile productivity application designed to help users manage
+              their daily tasks efficiently. Users can create, edit, delete, and
+              mark tasks as complete. The app includes features such as task
+              categorization, priority levels, and a clean interactive user
+              interface. The project strengthened understanding of
+              component-based UI design and state management in mobile
+              environments.
+            </td>
+            <td>React Native, JavaScript, CSS, HTML, Node.js</td>
+          </tr>
+          <tr>
+            <td>Hospital Management System</td>
+            <td>
+              A comprehensive system developed to manage hospital administrative
+              operations. It includes modules for managing patient records,
+              doctor schedules, room/ward assignments, pharmacy stock, and
+              billing. This system reduces manual paperwork, ensures secure data
+              handling, and improves decision-making speed within healthcare
+              institutions.
+            </td>
+            <td>Java, MySQL</td>
+          </tr>
+          <tr>
+            <td>Library Management System</td>
+            <td>
+              A database-supported application to manage book availability,
+              borrowing/returning transactions, due dates, and fine
+              calculations. The system improves librarian workflow, reduces
+              manual errors, and ensures accurate record keeping. It also
+              supports searching and filtering books by title, author, or
+              category.
+            </td>
+            <td>Java, MySQL</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="contact" id="contact">
+      <h3>Contact Me</h3>
+
+      <form>
+        <div class="form-row">
+          <label for="name">Name:</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Enter your name here"
+            required
+          />
+        </div>
+
+        <div class="form-row">
+          <label for="email">Email:</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Enter your email here"
+            required
+          />
+        </div>
+
+        <div class="form-row">
+          <label for="message">Message:</label>
+          <textarea
+            id="message"
+            name="message"
+            rows="4"
+            placeholder="Enter your message here"
+            required
+          ></textarea>
+        </div>
+
+        <div class="form-btn">
+          <button type="submit">Submit</button>
+        </div>
+      </form>
+    </div>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <footer>
+      <p>
+        <a href="https://github.com/ravishan21-tech">Github</a>
+        <a
+          href="https://www.linkedin.com/in/ravishan-liyanage-21336b366?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+          >Linkedln</a
+        >
+      </p>
+      <p class="footer-txt">© 2025 Ravishan Liyanage. All Rights Reserved</p>
+    </footer>
+  </body>
 </html>
